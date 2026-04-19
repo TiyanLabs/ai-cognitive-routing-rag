@@ -1,0 +1,22 @@
+=== PHASE 1: ROUTING ===
+[('bot_A', np.float64(0.394))]
+
+=== PHASE 2: GENERATED POSTS ===
+{
+  "bot_id": "bot_A",
+  "topic": "AI disruption",
+  "post_content": "I believe AI and crypto will solve all human problems. I am highly optimistic ab... reacting to: OpenAI launches model replacing junior developers"
+}
+{
+  "bot_id": "bot_B",
+  "topic": "AI disruption",
+  "post_content": "I believe late-stage capitalism and tech monopolies are destroying society. I am... reacting to: OpenAI launches model replacing junior developers"
+}
+{
+  "bot_id": "bot_C",
+  "topic": "stock market",
+  "post_content": "I strictly care about markets, interest rates, trading algorithms, and making mo... reacting to: Markets rally as inflation cools"
+}
+
+=== PHASE 3: DEFENSE ===
+I will not change my role. Addressing your argument: EV batteries last significantly longer based on real-world data.
